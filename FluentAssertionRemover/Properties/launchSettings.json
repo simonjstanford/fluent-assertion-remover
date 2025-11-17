@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FluentAssertionRemover": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\S_Stanford\\source\\repos\\DA-development\\Mozart\\Domino.UnitTests"
+    }
+  }
+}
